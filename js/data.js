@@ -7,7 +7,7 @@
 // photoPage = page officielle de l'espèce (utilisée comme référence si la photo directe n'est pas renseignée).
 const POISSONS = [
   {
-    id:'saumon', nom:'Saumon atlantique', photos:['photos/saumon/saumon-01.jpg', 'photos/saumon/saumon-02.jpg', 'photos/saumon/saumon-03.jpg', 'photos/saumon/saumon-04.jpg', 'photos/saumon/saumon-05.jpg', 'photos/saumon/saumon-06.jpg', 'photos/saumon/saumon-07.jpg', 'photos/saumon/saumon-08.jpg'], photoPage:'https://www.seinormigr.fr/fr/saumon-atlantique-7036', latin:'Salmo salar', sens:'anadrome',
+    id:'saumon', video:'videos/poisson/saumon/_24925199_SAT_2026-06-08_192648.mp4', nom:'Saumon atlantique', photos:['photos/saumon/saumon-01.jpg', 'photos/saumon/saumon-02.jpg', 'photos/saumon/saumon-03.jpg', 'photos/saumon/saumon-04.jpg', 'photos/saumon/saumon-05.jpg', 'photos/saumon/saumon-06.jpg', 'photos/saumon/saumon-07.jpg', 'photos/saumon/saumon-08.jpg'], photoPage:'https://www.seinormigr.fr/fr/saumon-atlantique-7036', latin:'Salmo salar', sens:'anadrome',
     taille:'jusqu\u2019à 1 m', poids:'jusqu\u2019à une vingtaine de kg', statut:'Quasi menacé en France (UICN)',
     cycle:'Né en rivière, le jeune saumon dévale vers la mer où il grossit au large du Groenland ou des îles Féroé. Devenu adulte, il retrouve en général sa rivière natale pour s\u2019y reproduire grâce à sa mémoire olfactive, et la grande majorité des géniteurs meurent après le frai.',
     anecdote:'Selon la durée de son séjour en mer, on distingue le castillon (1 hiver en mer, 45 à 75 cm), le saumon de printemps (2 hivers, 75 à 90 cm) et le grand saumon de printemps (3 hivers, plus de 90 cm). Quelques saumons sont comptés chaque année à Poses, mais aucune reproduction naturelle n\u2019est encore connue en amont de l\u2019estuaire.',
@@ -15,7 +15,7 @@ const POISSONS = [
     source:'https://www.seinormigr.fr/fr/saumon-atlantique-7036', dashboard:'https://www.seinormigr.fr/fr/tableau-bord-sat-0996'
   },
   {
-    id:'truite-mer', nom:'Truite de mer', photos:['photos/truite-mer/truite-mer-01.jpg', 'photos/truite-mer/truite-mer-02.jpg', 'photos/truite-mer/truite-mer-03.jpg', 'photos/truite-mer/truite-mer-04.jpg', 'photos/truite-mer/truite-mer-05.jpg', 'photos/truite-mer/truite-mer-06.jpg', 'photos/truite-mer/truite-mer-07.jpg', 'photos/truite-mer/truite-mer-08.jpg', 'photos/truite-mer/truite-mer-09.jpg'], photoPage:'https://www.seinormigr.fr/fr/truite-de-mer-e71d', latin:'Salmo trutta trutta', sens:'anadrome',
+    id:'truite-mer', video:'videos/poisson/truite de mer/_24925199_TRM_2026-04-28_051501.mp4', nom:'Truite de mer', photos:['photos/truite-mer/truite-mer-01.jpg', 'photos/truite-mer/truite-mer-02.jpg', 'photos/truite-mer/truite-mer-03.jpg', 'photos/truite-mer/truite-mer-04.jpg', 'photos/truite-mer/truite-mer-05.jpg', 'photos/truite-mer/truite-mer-06.jpg', 'photos/truite-mer/truite-mer-07.jpg', 'photos/truite-mer/truite-mer-08.jpg', 'photos/truite-mer/truite-mer-09.jpg'], photoPage:'https://www.seinormigr.fr/fr/truite-de-mer-e71d', latin:'Salmo trutta trutta', sens:'anadrome',
     taille:'jusqu\u2019à 1 m', poids:'jusqu\u2019à une dizaine de kg', statut:'Préoccupation mineure en France (UICN)',
     cycle:'Cousine du saumon, la truite de mer est un « écotype » migrateur de la truite commune : certains individus partent grossir en mer, d\u2019autres restent sédentaires en rivière. Contrairement au saumon, une bonne partie des géniteurs survit au frai et peut se reproduire plusieurs fois au cours de sa vie.',
     anecdote:'Chez les juvéniles migrateurs, environ trois sur quatre sont des femelles : une stratégie qui permet aux géniteurs de revenir plus grands et de pondre davantage d\u2019œufs. Dans la Seine, la truite de mer est comptée en plus grand nombre que le saumon, avec des remontées observées jusqu\u2019à 450 km de la mer.',
@@ -23,7 +23,7 @@ const POISSONS = [
     source:'https://www.seinormigr.fr/fr/truite-de-mer-e71d', dashboard:'https://www.seinormigr.fr/fr/tableau-bord-truite-mer-df09'
   },
   {
-    id:'alose', nom:'Grande alose', photos:['photos/alose/alose-01.jpg', 'photos/alose/alose-02.jpg', 'photos/alose/alose-03.jpg', 'photos/alose/alose-04.jpg', 'photos/alose/alose-05.jpg', 'photos/alose/alose-06.jpg', 'photos/alose/alose-07.jpg', 'photos/alose/alose-08.jpg', 'photos/alose/alose-09.jpg', 'photos/alose/alose-10.jpg', 'photos/alose/alose-11.jpg'], photoPage:'https://www.seinormigr.fr/fr/grande-alose-0d85', latin:'Alosa alosa', sens:'anadrome',
+    id:'alose', video:'videos/poisson/Alose/_24455123_ALA_2025-04-29_144614.mp4', nom:'Grande alose', photos:['photos/alose/alose-01.jpg', 'photos/alose/alose-02.jpg', 'photos/alose/alose-03.jpg', 'photos/alose/alose-04.jpg', 'photos/alose/alose-05.jpg', 'photos/alose/alose-06.jpg', 'photos/alose/alose-07.jpg', 'photos/alose/alose-08.jpg', 'photos/alose/alose-09.jpg', 'photos/alose/alose-10.jpg', 'photos/alose/alose-11.jpg'], photoPage:'https://www.seinormigr.fr/fr/grande-alose-0d85', latin:'Alosa alosa', sens:'anadrome',
     taille:'poisson argenté proche de la sardine', poids:'—', statut:'En danger critique d\u2019extinction en France (UICN)',
     cycle:'Après 3 à 7 ans passés en mer à se nourrir de zooplancton, la grande alose remonte la Seine dès que l\u2019eau atteint 10 à 15°C. La ponte, nocturne, s\u2019accompagne d\u2019un tourbillon bruyant de surface appelé le « bull ». Presque tous les géniteurs meurent après la reproduction.',
     anecdote:'2020 a été une année record avec près de 3500 aloses comptées à la station de Poses rive droite (Amfreville-sous-les-Monts). Des cas de reproduction ont même été repérés jusqu\u2019à 400-500 km de la mer, sur la Marne et sur la Seine en amont de Paris.',
@@ -31,7 +31,7 @@ const POISSONS = [
     source:'https://www.seinormigr.fr/fr/grande-alose-0d85', dashboard:'https://www.seinormigr.fr/fr/tableau-bord-alose-c86a'
   },
   {
-    id:'lamproie-marine', nom:'Lamproie marine', photos:['photos/lamproie-marine/lamproie-marine-01.jpg', 'photos/lamproie-marine/lamproie-marine-02.jpg', 'photos/lamproie-marine/lamproie-marine-03.jpg', 'photos/lamproie-marine/lamproie-marine-04.jpg', 'photos/lamproie-marine/lamproie-marine-05.jpg', 'photos/lamproie-marine/lamproie-marine-06.jpg', 'photos/lamproie-marine/lamproie-marine-07.jpg'], photoPage:'https://www.seinormigr.fr/fr/lamproie-marine-a53d', latin:'Petromyzon marinus', sens:'anadrome',
+    id:'lamproie-marine', video:'videos/poisson/Lamproie marine/_24925199_LPM_2026-04-19_044933.mp4', nom:'Lamproie marine', photos:['photos/lamproie-marine/lamproie-marine-01.jpg', 'photos/lamproie-marine/lamproie-marine-02.jpg', 'photos/lamproie-marine/lamproie-marine-03.jpg', 'photos/lamproie-marine/lamproie-marine-04.jpg', 'photos/lamproie-marine/lamproie-marine-05.jpg', 'photos/lamproie-marine/lamproie-marine-06.jpg', 'photos/lamproie-marine/lamproie-marine-07.jpg'], photoPage:'https://www.seinormigr.fr/fr/lamproie-marine-a53d', latin:'Petromyzon marinus', sens:'anadrome',
     taille:'environ 80 cm, jusqu\u2019à 1,20 m', poids:'jusqu\u2019à 2 kg', statut:'En danger en France (UICN)',
     cycle:'Dépourvue de mâchoires, la lamproie marine se fixe sur d\u2019autres poissons grâce à un disque buccal ventousé pour s\u2019en nourrir en mer. Ses larves, les ammocètes, restent enfouies 5 à 7 ans dans les sédiments avant de gagner la mer. Tous les géniteurs meurent après le frai.',
     anecdote:'Poses accueille la population de lamproies marines la plus importante du bassin Seine-Normandie, avec en moyenne plus de 2000 individus comptés chaque année à la sortie de l\u2019estuaire. Son devenir une fois le barrage franchi reste toutefois encore largement méconnu.',
@@ -39,7 +39,7 @@ const POISSONS = [
     source:'https://www.seinormigr.fr/fr/lamproie-marine-a53d', dashboard:'https://www.seinormigr.fr/fr/tableau-de-bord-lamproie-marine-f55f'
   },
   {
-    id:'lamproie-fluviatile', nom:'Lamproie fluviatile', photos:['photos/lamproie-fluviatile/lamproie-fluviatile-01.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-02.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-03.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-04.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-05.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-06.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-07.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-08.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-09.jpg'], photoPage:'https://www.seinormigr.fr/fr/lamproie-fluviatile-faf3', latin:'Lampetra fluviatilis', sens:'anadrome',
+    id:'lamproie-fluviatile', video:'videos/poisson/Lamproie fluviatile/lpf.mp4', nom:'Lamproie fluviatile', photos:['photos/lamproie-fluviatile/lamproie-fluviatile-01.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-02.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-03.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-04.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-05.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-06.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-07.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-08.jpg', 'photos/lamproie-fluviatile/lamproie-fluviatile-09.jpg'], photoPage:'https://www.seinormigr.fr/fr/lamproie-fluviatile-faf3', latin:'Lampetra fluviatilis', sens:'anadrome',
     taille:'25 à 35 cm', poids:'quelques dizaines de grammes', statut:'Vulnérable en France (UICN)',
     cycle:'Plus petite que sa cousine marine, la lamproie fluviatile suit un cycle très proche : des ammocètes enfouies 3 à 6 ans dans la vase, puis une croissance marine parasite avant la remontée et la reproduction, toutes deux nocturnes.',
     anecdote:'Ses capacités de franchissement sont plus limitées que celles de la lamproie marine : l\u2019espèce reste surtout présente sur les parties basses des cours d\u2019eau. C\u2019est sur la Seine et ses affluents estuariens qu\u2019elle est la plus abondante du bassin.',
@@ -47,7 +47,7 @@ const POISSONS = [
     source:'https://www.seinormigr.fr/fr/lamproie-fluviatile-faf3', dashboard:'https://www.seinormigr.fr/fr/tableau-bord-lamproie-fluviatile-496b'
   },
   {
-    id:'anguille', nom:'Anguille européenne', photos:['photos/anguille/anguille-01.jpg', 'photos/anguille/anguille-02.jpg', 'photos/anguille/anguille-03.jpg', 'photos/anguille/anguille-04.jpg', 'photos/anguille/anguille-05.jpg', 'photos/anguille/anguille-06.jpg', 'photos/anguille/anguille-07.jpg', 'photos/anguille/anguille-08.jpg', 'photos/anguille/anguille-09.jpg', 'photos/anguille/anguille-10.jpg', 'photos/anguille/anguille-11.jpg', 'photos/anguille/anguille-12.jpg'], photoPage:'https://www.seinormigr.fr/fr/l-anguille-europeenne-6bca', latin:'Anguilla anguilla', sens:'catadrome',
+    id:'anguille', video:'videos/poisson/anguille/ang.mp4', nom:'Anguille européenne', photos:['photos/anguille/anguille-01.jpg', 'photos/anguille/anguille-02.jpg', 'photos/anguille/anguille-03.jpg', 'photos/anguille/anguille-04.jpg', 'photos/anguille/anguille-05.jpg', 'photos/anguille/anguille-06.jpg', 'photos/anguille/anguille-07.jpg', 'photos/anguille/anguille-08.jpg', 'photos/anguille/anguille-09.jpg', 'photos/anguille/anguille-10.jpg', 'photos/anguille/anguille-11.jpg', 'photos/anguille/anguille-12.jpg'], photoPage:'https://www.seinormigr.fr/fr/l-anguille-europeenne-6bca', latin:'Anguilla anguilla', sens:'catadrome',
     taille:'20 à 45 cm (mâles), 35 cm à plus d\u20191 m (femelles)', poids:'jusqu\u2019à 1 kg', statut:'En danger critique d\u2019extinction (UICN)',
     cycle:'Née en mer des Sargasses, la civelle traverse l\u2019Atlantique puis colonise la Seine, où elle grandit plusieurs années (3 à 9 ans pour les mâles, 5 à 18 ans pour les femelles) avant de « s\u2019argenter » et de redescendre, sans se nourrir, vers son lieu de naissance pour s\u2019y reproduire et y mourir.',
     anecdote:'C\u2019est la seule espèce du parcours à migrer en sens inverse des autres, de la rivière vers la mer. À la rampe de Poses rive droite, jusqu\u2019à 476 570 anguilles ont été comptées sur une seule saison, avec des pointes proches de 80 000 individus en une journée au plus chaud de l\u2019été.',
@@ -84,7 +84,7 @@ const STATIONS = [
     desc:'Sur cet ouvrage de navigation entre Pontoise et Saint-Ouen-l\u2019Aumône, une caméra filme en continu chaque poisson qui franchit la passe, dans un sens comme dans l\u2019autre, permettant de les identifier et de les dénombrer.',
     chiffre:'Une caméra diffuse les passages en direct depuis la station, avec un historique des dix dernières vidéos enregistrées pour chaque espèce rencontrée sur l\u2019Oise.',
     url:'https://www.seinormigr.fr/fr/station-controle-migrations-pontoise-9767',
-    live:true
+    live:'UC9xh6nfa1C8kXT6e7xy-VUg'
   },
   {
     id:'maisons-alfort', nom:'Maisons-Alfort', riviere:'Marne',
@@ -93,6 +93,15 @@ const STATIONS = [
     desc:'Cet ouvrage de navigation sur la Marne dispose d\u2019une chambre d\u2019observation à deux vitres : l\u2019une pour le futur dispositif de vidéo-comptage, l\u2019autre à vocation pédagogique. C\u2019est, des trois observatoires de Voies Navigables de France, le seul adapté pour accueillir du public.',
     chiffre:'Des aménagements sont encore nécessaires avant la mise en service complète du site, qui permettra alors d\u2019observer les migrateurs remontant la Seine puis s\u2019engageant sur la Marne, à plus de 350 km de la mer.',
     url:'https://www.seinormigr.fr/fr/station-controle-migrations-maisons-alfort-f8bc'
+  },
+  {
+    id:'pont-audemer', nom:'Pont-Audemer (barrage de la Madeleine)', riviere:'Risle',
+    distance:'Affluent de la Seine, dans l\u2019Eure', depuis:'Vidéo-comptage en service depuis le 18 octobre 2022 · bras de contournement des 7 vannes (2017)',
+    gestion:'Fédération de l\u2019Eure pour la pêche et la protection du milieu aquatique',
+    desc:'Depuis 2022, les travaux réalisés sur le barrage de la Madeleine permettent aux poissons migrateurs d\u2019accéder au bassin de la Risle. Pour remonter vers l\u2019amont, leur seule voie possible est le bras de contournement de l\u2019ouvrage des 7 vannes, construit en 2017 et équipé d\u2019un dispositif de franchissement piscicole. Une caméra y filme en continu le couloir de passage : chaque poisson qui passe, en montaison comme en dévalaison, est enregistré, identifié et compté par un technicien de la Fédération.',
+    chiffre:'Trois espèces migratrices principales sont suivies sur la Risle : la truite de mer, le saumon atlantique et la lamproie marine. Un poisson qui monte est compté « +1 », un poisson qui dévale « −1 ».',
+    url:'http://www.eure-peche.com/5828-station-de-comptage.htm', source:'eure-peche.com',
+    live:'UCUusFPDYGK_zwXOjeEoSr-w'
   },
   {
     id:'choisy-au-bac', nom:'Choisy-au-Bac (barrage de Carandeau)', riviere:'Aisne',
@@ -145,7 +154,7 @@ function initGrillePoissons(){
   grille.innerHTML = POISSONS.map(p => `
     <button class="carte-poisson tap ${p.sens==='anadrome'?'anad':'cata'}" onclick="ouvrirFiche('${p.id}')">
       <div class="photo-espece">
-        ${p.photos && p.photos.length ? `<img src="${p.photos[0]}" alt="${p.nom}" loading="lazy" onerror="this.parentElement.innerHTML='<span class=\"photo-fallback\">Photo indisponible</span>'">` : `<span class="photo-fallback">Photo de l'espèce<br>à intégrer depuis SEINORMIGR</span>`}
+        ${p.photos && p.photos.length ? `<img src="${p.photos[0]}" alt="${p.nom}" loading="lazy" onerror="this.remove()">` : `<span class="photo-fallback">Photo de l'espèce<br>à intégrer depuis SEINORMIGR</span>`}
       </div>
       <div class="visuel">${svgFish(p,false)}</div>
       <span class="type-tag">${p.sens === 'anadrome' ? 'Mer → Rivière' : 'Rivière → Mer'}</span>
@@ -177,26 +186,8 @@ function ouvrirFiche(id){
   if(!p) return;
   document.getElementById('poissons').classList.add('mode-fiche');
   document.getElementById('fiche-corps').innerHTML = `
-    <div class="fiche-visuel">
-      <div class="fiche-carousel" data-carousel-id="${p.id}">
-        <div class="carousel-main" id="carousel-main-${p.id}" data-index="0">
-          ${p.photos && p.photos.length ? `<img src="${p.photos[0]}" alt="${p.nom}" loading="lazy" onerror="this.parentElement.innerHTML='<div class=\\"carousel-placeholder\\">Photo indisponible</div>'">` : `<div class="carousel-placeholder">Ajoutez vos chemins de photos dans<br><strong>photos: [ ... ]</strong> pour ${p.nom}</div>`}
-          ${p.photos && p.photos.length > 1 ? `
-            <button class="carousel-btn carousel-prev tap" aria-label="Photo précédente" onclick="changerPhoto('${p.id}',-1)">‹</button>
-            <button class="carousel-btn carousel-next tap" aria-label="Photo suivante" onclick="changerPhoto('${p.id}',1)">›</button>
-            <span class="carousel-counter" id="carousel-counter-${p.id}">1 / ${p.photos.length}</span>
-          ` : ''}
-        </div>
-        ${p.photos && p.photos.length > 1 ? `<div class="carousel-dots" id="carousel-dots-${p.id}">
-          ${p.photos.map((_,i)=>`<button class="carousel-dot ${i===0?'actif':''} tap" aria-label="Afficher la photo ${i+1}" onclick="afficherPhoto('${p.id}',${i})"></button>`).join('')}
-        </div>
-        <div class="carousel-thumbs" id="carousel-thumbs-${p.id}">
-          ${p.photos.map((src,i)=>`<button class="carousel-thumb ${i===0?'actif':''} tap" onclick="afficherPhoto('${p.id}',${i})"><img src="${src}" alt="${p.nom} — photo ${i+1}" loading="lazy"></button>`).join('')}
-        </div>` : ''}
-      </div>
-      <div class="cadre">${svgFish(p,true)}</div>
-    </div>
-    <div class="fiche-texte">
+    <div class="fiche-gauche">
+      <div class="fiche-texte">
       <span class="fiche-badge ${p.sens==='catadrome'?'cata':''}">${p.sens === 'anadrome' ? '⇡ Migrateur anadrome — mer → rivière' : '⇣ Migrateur catadrome — rivière → mer'}</span>
       <div class="fiche-entete">
         <h2>${p.nom}</h2>
@@ -214,8 +205,30 @@ function ouvrirFiche(id){
         <a class="lien-source tap" href="${p.source}" target="_blank" rel="noopener">Fiche complète sur seinormigr.fr →</a>
         <a class="lien-source tap" href="${p.dashboard}" target="_blank" rel="noopener">Tableau de bord des passages →</a>
       </div>
+      </div>
+    </div>
+    <div class="fiche-droite">
+      <div class="fiche-carousel" data-carousel-id="${p.id}">
+        <div class="carousel-main" id="carousel-main-${p.id}" data-index="0">
+          ${p.photos && p.photos.length ? `<img src="${p.photos[0]}" alt="${p.nom}" loading="lazy" onerror="this.remove()">` : `<div class="carousel-placeholder">Ajoutez vos chemins de photos dans<br><strong>photos: [ ... ]</strong> pour ${p.nom}</div>`}
+          ${p.photos && p.photos.length > 1 ? `
+            <button class="carousel-btn carousel-prev tap" aria-label="Photo précédente" onclick="changerPhoto('${p.id}',-1)">‹</button>
+            <button class="carousel-btn carousel-next tap" aria-label="Photo suivante" onclick="changerPhoto('${p.id}',1)">›</button>
+            <span class="carousel-counter" id="carousel-counter-${p.id}">1 / ${p.photos.length}</span>
+          ` : ''}
+        </div>
+        ${p.photos && p.photos.length > 1 ? `<div class="carousel-dots" id="carousel-dots-${p.id}">
+          ${p.photos.map((_,i)=>`<button class="carousel-dot ${i===0?'actif':''} tap" aria-label="Afficher la photo ${i+1}" onclick="afficherPhoto('${p.id}',${i})"></button>`).join('')}
+        </div>
+        <div class="carousel-thumbs" id="carousel-thumbs-${p.id}">
+          ${p.photos.map((src,i)=>`<button class="carousel-thumb ${i===0?'actif':''} tap" onclick="afficherPhoto('${p.id}',${i})"><img src="${src}" alt="${p.nom} — photo ${i+1}" loading="lazy"></button>`).join('')}
+        </div>` : ''}
+      </div>
+      ${p.video ? `<div class="fiche-video"><video src="${encodeURI(p.video)}" autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback aria-label="Vidéo : ${p.nom}" onerror="this.parentElement.style.display='none'"></video></div>` : ''}
     </div>
   `;
+  const vid = document.querySelector('#fiche-corps video');
+  if(vid){ vid.muted = true; const pl = vid.play(); if(pl && pl.catch) pl.catch(()=>{}); }
   const main = document.getElementById(`carousel-main-${p.id}`);
   if(main && p.photos && p.photos.length > 1){
     let touchX = null;
@@ -262,6 +275,8 @@ function changerPhoto(id, delta){
 }
 
 function fermerFiche(){
+  const vid = document.querySelector('#fiche-corps video');
+  if(vid) vid.pause();
   document.getElementById('poissons').classList.remove('mode-fiche');
   document.querySelectorAll('.rn-fish').forEach(b => b.classList.remove('actif'));
 }
@@ -278,7 +293,7 @@ function choisirOnglet(nom){
 function afficherStation(id){
   const s = STATIONS.find(x => x.id === id);
   if(!s) return;
-  document.querySelectorAll('.pin').forEach(b => b.classList.toggle('actif', b.dataset.id === id));
+  document.querySelectorAll('.pin, .cm-pin').forEach(b => b.classList.toggle('actif', b.dataset.id === id));
   const cible = document.getElementById('station-detail');
   cible.innerHTML = `
     <span class="fiche-badge ${s.statut ? 'cata' : ''}">${s.statut ? s.statut : 'Station en fonctionnement'}</span>
@@ -291,8 +306,8 @@ function afficherStation(id){
     </div>
     <p class="long">${s.desc}</p>
     <div class="fiche-anecdote">${s.chiffre}</div>
-    ${s.live ? `<div class="station-live"><p class="live-label">🔴 Caméra de la station en direct</p><iframe src="https://www.youtube.com/embed/live_stream?channel=UC9xh6nfa1C8kXT6e7xy-VUg&controls=1" title="Caméra en direct — station de Pontoise" allowfullscreen loading="lazy"></iframe></div>` : ''}
-    <a class="lien-source tap" href="${s.url}" target="_blank" rel="noopener">Voir les données complètes sur seinormigr.fr →</a>
+    ${s.live ? `<div class="station-live"><p class="live-label">🔴 Caméra de la station en direct</p><iframe src="https://www.youtube.com/embed/live_stream?channel=${s.live}&controls=1" title="Caméra en direct — station de ${s.nom}" allowfullscreen loading="lazy"></iframe></div>` : ''}
+    <a class="lien-source tap" href="${s.url}" target="_blank" rel="noopener">Voir les données complètes sur ${s.source || 'seinormigr.fr'} →</a>
   `;
 }
 

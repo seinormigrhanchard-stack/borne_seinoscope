@@ -6,3 +6,30 @@ Les photographies originales sont conservées dans photos/.
 
 Pour une mise en ligne, transférer tout le dossier SEINOSCOPE en conservant
 exactement cette arborescence et les noms de fichiers.
+
+VIDÉOS (fiches poissons)
+Chaque fiche poisson affiche une vidéo portrait (lecture automatique, muette, en boucle).
+Les fichiers sont dans videos/poisson/<espèce>/ et leurs chemins sont déclarés
+dans js/data.js (champ video: de chaque espèce). Format : MP4 (H.264).
+Pour remplacer une vidéo : déposer le nouveau .mp4 et ajuster le chemin dans js/data.js.
+
+AMBIANCE AQUATIQUE (écran « Les autres poissons du Seinoscope »)
+Fond d'eau, rayons de lumière, reflets, vagues de surface, plantes aquatiques (vallisnérie,
+roseaux/massettes, élodée), sable et galets, bulles. Tout est en CSS/SVG, sans fichier ni librairie en plus.
+- Calques : poissons.html (blocs « eau-* ») ; styles : fin de css/style.css ; code : fin de js/app.js.
+- Réglages : EAU_PLANTES_ARRIERE / EAU_PLANTES_AVANT (js/app.js) = position, taille et type des plantes ;
+  eauConstruireBulles() = quantité de bulles.
+- Fluidité : l'écran mesure sa vitesse à l'ouverture et passe seul en mode « léger » si la borne est lente.
+  Pour forcer : poissons.html?eau=leger  ou  poissons.html?eau=complet
+- La légende « Poissons holobiotiques » est maintenant posée sur le sable (elle était cachée sous la barre du bas).
+
+TAILLES DES POISSONS (écran « Les autres poissons du Seinoscope »)
+Les poissons sont affichés à l'échelle réelle les uns par rapport aux autres (silure 180 cm, brochet 100, sandre 80,
+carpe 80, barbeau 70, brème 50, ide 40, chevesne 40, perche 40, gardon 20, ablette 15).
+- Tailles et hauteur de nage : tableau HOLOBIO_TAILLES dans js/app.js (champ cm = longueur réelle).
+- Taille globale : variable --u (taille d'1 cm à l'écran) dans css/style.css, ligne « .holobio-screen{--u:... } ».
+
+FICHE D'UN POISSON MIGRATEUR
+Le bouton « Découvrir – Les autres poissons du Seinoscope » est masqué quand une fiche est ouverte (il reste sur la liste des espèces).
+Le poisson simplifié a été retiré : le carrousel photo occupe la colonne de droite (grand), la vidéo est placée dessous
+(portrait) ou sous le texte à gauche (paysage). Réglages : fin de css/style.css, bloc « Fiche d'un poisson migrateur ».

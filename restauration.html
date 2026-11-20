@@ -14,32 +14,48 @@
 <div class="marque"><span class="nom">SEINOSCOPE</span><span class="lieu">Poses · Eure · Passe à poissons</span></div>
 
 <nav aria-label="Navigation principale" class="nav-pages"><a href="index.html">Accueil</a><a href="poissons.html">Poissons</a><a href="seine.html">La Seine</a><a href="suivi.html">Suivi</a><a aria-current="page" href="restauration.html">Restauration</a><a href="carte.html">Carte</a><a href="jeunes.html">Espace jeunes</a></nav></div>
-<div style="padding:0 4vw; height:calc(100% - 13vh);">
-<div class="section-titre">
-<h1>Restaurer le fleuve</h1>
-<p class="sub">Redonner aux poissons migrateurs le chemin de leurs frayères</p>
+<div class="cc-wrap">
+<div class="section-titre cc-titre">
+<h1>La restauration de la continuité écologique de la Seine</h1>
+<p class="cc-def"><strong>La continuité écologique</strong>, c’est la libre circulation des poissons et des sédiments le long d’un cours d’eau. Barrages et seuils peuvent barrer la route des poissons migrateurs : on les équipe de <strong>passes à poissons</strong> pour qu’ils puissent remonter vers leurs zones de reproduction. <button type="button" id="cc-savoir" class="cc-savoir">En savoir plus</button></p>
 </div>
-<div class="etapes">
-<div class="etape">
-<div class="picto">🐟</div>
-<h4>Passe à poissons</h4>
-<p>Un dispositif en escalier de bassins successifs permet aux poissons de franchir le barrage de Poses malgré la différence de niveau d'eau, en dépensant le moins d'énergie possible.</p>
-<span class="partenaire">Syndicat de Léry-Poses</span>
+<div class="cc-layout">
+<div class="cc-cadre" id="cc-cadre">
+<div class="cc-scene" id="cc-scene"></div>
+<div class="cc-controles">
+<button type="button" id="cc-zoom-plus" aria-label="Zoomer">+</button>
+<button type="button" id="cc-zoom-moins" aria-label="Dézoomer">−</button>
+<button type="button" id="cc-zoom-reset" class="cc-reset" aria-label="Vue d’ensemble">⤢</button>
+<button type="button" id="cc-anim" class="cc-anim-btn actif" aria-pressed="true" aria-label="Animation : poissons migrateurs">🐟</button>
 </div>
-<div class="etape">
-<div class="picto">🌱</div>
-<h4>Continuité écologique</h4>
-<p>Au-delà de Poses, chaque obstacle du bassin est étudié pour être rendu franchissable, afin que les migrateurs puissent remonter jusqu'à leurs zones de frai historiques, sur la Seine, l'Oise ou la Marne.</p>
-<span class="partenaire">FD27</span>
-</div>
-<div class="etape">
-<div class="picto">🤝</div>
-<h4>Un projet partagé</h4>
-<p>Le Syndicat de Léry-Poses met le lieu à disposition, la Fédération de Pêche de l'Eure porte le réaménagement, SEINORMIGR anime le suivi scientifique face au public.</p>
-<span class="partenaire">Poses · Eure</span>
+<div class="cc-fiche" id="cc-fiche" role="status">
+<img src="img/pictos/barrage.png" alt="" draggable="false">
+<div class="cc-fiche-txt"><span class="cc-fiche-nom"></span><span class="cc-fiche-etat"></span><span class="cc-fiche-expl"></span></div>
+<button type="button" id="cc-fiche-fermer" aria-label="Fermer">×</button>
 </div>
 </div>
-<p class="pied-partenaires">Fédération Départementale de Pêche et de Protection des Milieux Aquatiques de l'Eure · SEINORMIGR · Syndicat Mixte de la Base de Plein Air et de Loisirs de Léry-Poses</p>
+<aside class="cc-legende" aria-label="Légende de la carte">
+<div class="cc-filtres" id="cc-filtres"></div>
+<div class="cc-actions">
+<button type="button" id="cc-tout-afficher">Tout afficher</button>
+<button type="button" id="cc-tout-masquer">Tout masquer</button>
+</div>
+<p class="cc-total" id="cc-total"></p>
+<p class="cc-source">Source : VNF — Direction territoriale Bassin de la Seine</p>
+</aside>
+</div>
+<div class="cc-modal" id="cc-modal" role="dialog" aria-modal="true" aria-labelledby="cc-modal-titre" hidden>
+<div class="cc-modal-boite">
+<button type="button" class="cc-modal-fermer" id="cc-modal-fermer" aria-label="Fermer">×</button>
+<h2 id="cc-modal-titre">Comprendre la continuité écologique</h2>
+<div class="cc-modal-grille">
+<section><span class="cc-modal-num">1</span><h3>Une rivière, c’est une route</h3><p>Les poissons migrateurs — anguille, lamproie marine, saumon atlantique, alose, truite de mer… — circulent entre la mer et les rivières pour se reproduire et grandir. Les sédiments (sables, graviers) doivent eux aussi pouvoir descendre le cours d’eau.</p></section>
+<section><span class="cc-modal-num">2</span><h3>Quand un ouvrage bloque le passage</h3><p>Barrages, écluses, seuils ou micro-centrales peuvent former des obstacles. Sans dispositif de franchissement, les poissons s’arrêtent devant l’ouvrage. Le <strong>front de colonisation</strong> est le point le plus en amont qu’ils peuvent atteindre.</p></section>
+<section><span class="cc-modal-num">3</span><h3>La solution : la passe à poissons</h3><p>Une passe à poissons est un dispositif qui permet de franchir l’ouvrage, par exemple en remontant par petits paliers successifs. Les barrages du bassin de la Seine sont équipés progressivement. Des chambres de visualisation permettent d’observer les poissons.</p></section>
+<section><span class="cc-modal-num">4</span><h3>Comment lire la carte ?</h3><p>Chaque pastille est un ouvrage. <b class="c-vert">Vert</b> : le passage est équipé. <b class="c-orange">Orange</b> : travaux en cours. <b class="c-bleu">Bleu</b> : études en cours. <b class="c-rose">Rose</b> : rien n’est programmé à ce jour. L’animation montre les poissons remonter la Seine : ils franchissent la passe à poissons de la centrale de Méricourt, puis sont fortement freinés à Suresnes, où seuls quelques-uns passent. Ceux-là rejoignent la Marne, mais sont bloqués à Créteil : c’est le front de colonisation. Sur l’Aisne, ils sont arrêtés à Villeneuve-Saint-Germain, et l’Oise reste libre (animation simplifiée : l’Oise et l’Aisne sont parcourues depuis leur confluence).</p></section>
+</div>
+</div>
+</div>
 </div>
 </section>
 <nav id="riviere-nav">
@@ -53,5 +69,8 @@
 </div>
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
+<script src="js/continuite-data.js"></script>
+<script src="js/continuite-geo.js"></script>
+<script src="js/continuite.js"></script>
 </body>
 </html>

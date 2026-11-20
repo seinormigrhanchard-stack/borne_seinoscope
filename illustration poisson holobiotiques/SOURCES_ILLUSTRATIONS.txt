@@ -1,0 +1,17 @@
+Illustrations prévues pour l’écran « Les autres poissons du Seinoscope »
+
+Les fichiers PNG sont référencés directement dans js/app.js depuis les URL de l’Observatoire des poissons Seine-Normandie (OPSN).
+Le téléchargement des fichiers binaires depuis cet environnement n’a pas abouti ; ce dossier contient donc cet inventaire et non les PNG eux-mêmes.
+
+Sources (illustrations attribuées à Victor Nowakowski sur les fiches OPSN) :
+Brochet : https://www.observatoire-poissons-seine-normandie.fr/wp-content/uploads/2018/04/Brochet_Nowakowski.png
+Sandre : https://www.observatoire-poissons-seine-normandie.fr/wp-content/uploads/2018/04/Sandre_Nowakowski.png
+Perche : https://www.observatoire-poissons-seine-normandie.fr/wp-content/uploads/2018/04/Perche_Nowakowski.png
+Brème commune : https://www.observatoire-poissons-seine-normandie.fr/wp-content/uploads/2018/04/Breme-commune_Nowakowski.png
+Gardon : https://www.observatoire-poissons-seine-normandie.fr/wp-content/uploads/2018/04/Gardon_Nowakowski.png
+Carpe commune : https://www.observatoire-poissons-seine-normandie.fr/wp-content/uploads/2018/04/Carpe-commune_Nowakowski-1.png
+Ablette : https://www.observatoire-poissons-seine-normandie.fr/wp-content/uploads/2018/04/Ablette_Nowakowski-1.png
+Barbeau fluviatile : https://www.observatoire-poissons-seine-normandie.fr/wp-content/uploads/2018/04/Barbeau-fluviatile_Nowakowski-1.png
+Ide mélanote : https://www.observatoire-poissons-seine-normandie.fr/wp-content/uploads/2018/04/ide-melanote.png
+Chevesne : https://www.observatoire-poissons-seine-normandie.fr/wp-content/uploads/2018/04/Chevesne_Nowakowski.png
+Silure glane : https://www.observatoire-poissons-seine-normandie.fr/wp-content/uploads/2018/04/silure_Nowakowski.png

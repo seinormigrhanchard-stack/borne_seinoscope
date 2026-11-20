@@ -14,6 +14,10 @@
 <div class="marque"><span class="nom">SEINOSCOPE</span><span class="lieu">Poses · Eure · Passe à poissons</span></div>
 
 <nav aria-label="Navigation principale" class="nav-pages"><a href="index.html">Accueil</a><a aria-current="page" href="poissons.html">Poissons</a><a href="seine.html">La Seine</a><a href="suivi.html">Suivi</a><a href="restauration.html">Restauration</a><a href="carte.html">Carte</a><a href="jeunes.html">Espace jeunes</a></nav></div>
+<button class="holobio-launch" type="button" onclick="ouvrirHolobio()" aria-label="Découvrir les autres poissons du Seinoscope">
+  <span class="holobio-launch-small">DÉCOUVRIR</span>
+  <strong>Les autres poissons<br>du Seinoscope</strong>
+</button>
 <div class="vue-liste">
 <div class="section-titre">
 <h1>Les poissons migrateurs</h1>
@@ -25,6 +29,25 @@
 <button class="retour-liste tap" onclick="fermerFiche()">← Toutes les espèces</button>
 <div class="fiche-corps" id="fiche-corps"></div>
 </div>
+<section id="holobio-screen" class="holobio-screen" aria-hidden="true">
+  <!-- Ambiance aquatique : fond d'eau, lumière, vagues -->
+  <div class="eau-fond" aria-hidden="true">
+    <div class="eau-lumiere"><div class="eau-rayons"></div><div class="eau-rayons r2"></div><div class="eau-caustiques"></div></div>
+    <div class="eau-surface"><div class="eau-vague"></div><div class="eau-vague v2"></div></div>
+  </div>
+  <div class="eau-plantes eau-plantes-arriere" id="eau-plantes-arriere" aria-hidden="true"></div>
+  <div class="eau-sol" id="eau-sol" aria-hidden="true"></div>
+  <div class="eau-bulles" id="eau-bulles-arriere" aria-hidden="true"></div>
+
+  <button class="holobio-back" type="button" onclick="fermerHolobio()">← Retour aux poissons migrateurs</button>
+  <div class="holobio-heading"><span>SEINOSCOPE · POSES</span><h1>Les autres poissons du Seinoscope</h1><p>Touchez un poisson pour en découvrir quelques caractéristiques</p></div>
+  <div id="holobio-swim" class="holobio-swim"></div>
+  <div id="holobio-info" class="holobio-info" aria-live="polite"></div>
+
+  <div class="eau-bulles eau-bulles-avant" id="eau-bulles-avant" aria-hidden="true"></div>
+  <div class="eau-plantes eau-plantes-avant" id="eau-plantes-avant" aria-hidden="true"></div>
+  <div class="holobio-bottom">Poissons holobiotiques · espèces d’eau douce</div>
+</section>
 </section>
 <nav id="riviere-nav">
 <span class="rn-label mer">← Mer</span>
