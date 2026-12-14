@@ -532,3 +532,45 @@ if(document.getElementById('holobio-screen')){
   eauConstruireSol();
   eauConstruireBulles();
 }
+
+/* ============================================================
+   LECTEUR EXTERNE : les liens vers un autre site s'ouvrent dans une fenêtre
+   de consultation (sans barre d'adresse, sans nouvel onglet) avec un bouton « Fermer ».
+   ============================================================ */
+(function(){
+  let lecteur = null;
+  function fermer(){
+    if(!lecteur) return;
+    const cadre = lecteur.querySelector('iframe'); if(cadre) cadre.src = 'about:blank';   // coupe vidéos et sons
+    lecteur.remove(); lecteur = null; document.removeEventListener('keydown', surTouche);
+  }
+  function surTouche(e){ if(e.key === 'Escape') fermer(); }
+  function ouvrir(url){
+    fermer();
+    let hote = url; try{ hote = new URL(url).hostname.replace(/^www\./, ''); }catch(_){}
+    lecteur = document.createElement('div');
+    lecteur.className = 'lecteur-externe';
+    lecteur.setAttribute('role', 'dialog'); lecteur.setAttribute('aria-modal', 'true'); lecteur.setAttribute('aria-label', 'Consultation de ' + hote);
+    lecteur.innerHTML =
+      '<div class="lecteur-barre"><span class="lecteur-titre">Consultation · <b></b></span>' +
+      '<button type="button" class="lecteur-fermer tap">✕ Fermer</button></div>' +
+      '<div class="lecteur-corps"><p class="lecteur-chargement">Chargement de la page…</p>' +
+      '<iframe title="Page externe" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms"></iframe></div>';
+    lecteur.querySelector('.lecteur-titre b').textContent = hote;
+    const cadre = lecteur.querySelector('iframe');
+    cadre.addEventListener('load', () => { const c = lecteur && lecteur.querySelector('.lecteur-chargement'); if(c) c.remove(); });
+    lecteur.querySelector('.lecteur-fermer').addEventListener('click', fermer);
+    document.body.appendChild(lecteur);
+    cadre.src = url;
+    lecteur.querySelector('.lecteur-fermer').focus();
+    document.addEventListener('keydown', surTouche);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a[href]'); if(!a) return;
+    let u; try{ u = new URL(a.href, location.href); }catch(_){ return; }
+    if(!/^https?:$/.test(u.protocol)) return;                       // liens internes (fichiers du projet) : inchangés
+    if(location.protocol !== 'file:' && u.origin === location.origin) return;
+    e.preventDefault(); ouvrir(u.href);
+  }, true);
+  window.fermerLecteurExterne = fermer;
+})();

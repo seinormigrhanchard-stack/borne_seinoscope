@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#071C24">
   <title>SEINOSCOPE — Le vidéo-comptage</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/portrait.css" media="(orientation: portrait)">
 </head>
 <body>
 <div id="app">
@@ -13,17 +14,29 @@
 <div class="entete">
 <div class="marque"><span class="nom">SEINOSCOPE</span><span class="lieu">Poses · Eure · Passe à poissons</span></div>
 
-<nav aria-label="Navigation principale" class="nav-pages"><a href="index.html">Accueil</a><a href="poissons.html">Poissons</a><a href="seine.html">La Seine</a><a aria-current="page" href="suivi.html">Suivi</a><a href="restauration.html">Restauration</a><a href="carte.html">Carte</a><a href="jeunes.html">Espace jeunes</a></nav></div>
-<div class="cc-wrap">
-<a class="suivi-retour" href="suivi.html">← Le suivi scientifique</a>
-<div class="section-titre">
-<h1><span class="suivi-pic-t">🎥</span> Le vidéo-comptage</h1>
-</div>
-<div class="suivi-detail">
-<div class="suivi-texte"><p class="a-venir">Texte à venir.</p></div>
-<div class="suivi-photos">
-<div class="suivi-photo a-venir">Photo à venir</div>
-<div class="suivi-photo a-venir">Photo à venir</div>
+<nav aria-label="Navigation principale" class="nav-pages"><a href="index.html">Accueil</a><a href="poissons.html">Poissons</a><a href="seine.html">La Seine</a><a aria-current="page" href="suivi.html">Suivis</a><a href="restauration.html">Restauration</a><a href="carte.html">Carte</a><a href="jeunes.html">Espace jeunes</a></nav></div>
+<div class="suivi-page">
+<a class="suivi-retour" href="suivi.html">← Les suivis scientifiques</a>
+<div class="suivi-fiche">
+<article class="suivi-texte-riche">
+<p class="sp-eyebrow">🎥 Le vidéo-comptage</p>
+<h1>Le vidéo-comptage : une caméra sous l&#x27;eau pour observer les migrateurs</h1>
+<button type="button" class="btn-expert tap" data-video="videos/paroles-d-experts/videocomptage.mp4" data-titre="Le vidéo-comptage">🎙️ Parole d’expert</button>
+<p class="sp-lead">Comment compter les grands poissons migrateurs (saumon atlantique, truite de mer, grande alose, lamproie marine) sans jamais les manipuler ? À travers le réseau des stations de contrôle (STACOMI) du bassin Seine-Normandie, Seinormigr et ses partenaires utilisent le <strong>vidéo-comptage</strong>.</p>
+<p>Installé au cœur des <strong>passes à poissons</strong>, ce dispositif fonctionne en continu, <strong>24h/24 et 7j/7</strong> :</p>
+<ul class="sp-points">
+<li><strong>Le couloir vitré :</strong> En remontant la passe de bassin en bassin, chaque poisson traverse un passage étroit équipé d&#x27;une vitre et d&#x27;un fond rétroéclairé qui fait ressortir sa silhouette.</li>
+<li><strong>La détection automatique :</strong> Dès qu&#x27;un poisson passe devant la vitre, une caméra enregistre une courte séquence vidéo. L&#x27;animal poursuit sa route vers l&#x27;amont sans aucun stress ni arrêt.</li>
+<li><strong>L&#x27;analyse par les techniciens :</strong> Les vidéos sont ensuite visionnées par les opérateurs pour <strong>identifier l&#x27;espèce, mesurer la taille</strong> de l&#x27;individu et noter l&#x27;heure ainsi que les conditions (température de l&#x27;eau, débit) de son passage.</li>
+</ul>
+<h3>Un thermomètre de la santé des rivières</h3>
+<p>Des fleuves côtiers normands (Touques, Orne, Vire, Béthune) jusqu&#x27;au barrage de Poses sur la Seine ou à Pontoise sur l&#x27;Oise, ce réseau permet de dresser un bilan annuel précis des populations qui reviennent de l&#x27;océan pour se reproduire en eau douce. Ces données essentielles permettent de vérifier l&#x27;efficacité des passes à poissons et de mieux protéger ces espèces fragiles.</p>
+</article>
+<div class="sg" data-photos='["img/suivi/videocomptage/1.jpg", "img/suivi/videocomptage/2.jpg", "img/suivi/videocomptage/3.jpg", "img/suivi/videocomptage/4.jpg", "img/suivi/videocomptage/5.jpg"]' data-alt="Photo du suivi : Le vidéo-comptage">
+<div class="sg-main"><div class="sg-fond"></div><img class="sg-img" alt="" draggable="false">
+<button type="button" class="sg-fleche prev" aria-label="Photo précédente">‹</button><button type="button" class="sg-fleche next" aria-label="Photo suivante">›</button>
+<span class="sg-compteur"></span></div>
+<div class="sg-vignettes"><button type="button" class="sg-vignette tap" data-i="0" aria-label="Photo 1"><img src="img/suivi/videocomptage/t1.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="1" aria-label="Photo 2"><img src="img/suivi/videocomptage/t2.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="2" aria-label="Photo 3"><img src="img/suivi/videocomptage/t3.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="3" aria-label="Photo 4"><img src="img/suivi/videocomptage/t4.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="4" aria-label="Photo 5"><img src="img/suivi/videocomptage/t5.jpg" alt="" draggable="false"></button></div>
 </div>
 </div>
 </div>
@@ -39,5 +52,6 @@
 </div>
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
+<script src="js/suivi-page.js"></script>
 </body>
 </html>

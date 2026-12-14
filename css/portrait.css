@@ -1,0 +1,259 @@
+/* Borne en PORTRAIT (écran 68 × 120 cm, ex. 1080 × 1920 px) : tailles de caractères agrandies pour la lecture à distance.
+   Les valeurs viennent d'un agrandissement automatique de style.css (× 2,3 sur les tailles en vw ; × 1,3 pour celles déjà prévues pour le portrait),
+   puis la mise en page est ajustée page par page. */
+@media (orientation:portrait){
+.veille-eyebrow{font-size:clamp(18px,2.53vw,60px);}
+.veille-titre{font-size:clamp(57px,9.00vw,288px);}
+.veille-sous{font-size:clamp(21px,3.22vw,60px);}
+.veille-cta{font-size:clamp(20px,2.99vw,60px);}
+.marque .nom{font-size:clamp(30px,4.60vw,90px);}
+.marque .lieu{font-size:clamp(18px,1.95vw,60px);}
+.btn-accueil{font-size:clamp(18px,2.30vw,60px);}
+.accueil-intro h1{font-size:clamp(42px,7.36vw,138px);}
+.accueil-intro p{font-size:clamp(18px,2.42vw,60px);}
+.carte-menu .num{font-size:clamp(18px,2.07vw,60px);}
+.carte-menu h3{font-size:clamp(22px,3.45vw,63px);}
+.carte-menu .desc{font-size:clamp(18px,2.02vw,60px);}
+.carte-menu .fleche{font-size:clamp(27px,3.68vw,72px);}
+.rn-label{font-size:clamp(18px,1.90vw,60px);}
+.rn-fish .nom-mini{font-size:clamp(18px,1.90vw,60px);}
+.section-titre h1{font-size:clamp(36px,6.44vw,126px);}
+.section-titre .sub{font-size:clamp(18px,2.18vw,60px);}
+.carte-poisson .photo-espece .photo-fallback{font-size:1.90vw;}
+.carte-poisson .type-tag{font-size:clamp(18px,1.90vw,60px);}
+.carte-poisson h3{font-size:clamp(22px,3.22vw,60px);}
+.carte-poisson .latin{font-size:clamp(18px,1.95vw,60px);}
+.carousel-placeholder{font-size:clamp(18px,1.90vw,60px);}
+.carousel-btn{font-size:clamp(30px,4.14vw,84px);}
+.carousel-counter{font-size:1.90vw;}
+.retour-liste{font-size:clamp(18px,2.30vw,60px);}
+.fiche-entete h2{font-size:clamp(36px,5.52vw,114px);}
+.fiche-entete .latin{font-size:clamp(20px,2.53vw,60px);}
+.fiche-badge{font-size:clamp(18px,1.95vw,60px);}
+.stat .label{font-size:clamp(18px,1.90vw,60px);}
+.stat .valeur{font-size:clamp(20px,2.64vw,60px);}
+.fiche-texte p.long{font-size:clamp(20px,2.53vw,60px);}
+.fiche-anecdote{font-size:clamp(18px,2.42vw,60px);}
+.lien-source{font-size:clamp(18px,2.12vw,60px);}
+.onglet{font-size:clamp(18px,2.42vw,60px);}
+.frise-item .periode{font-size:clamp(18px,2.18vw,60px);}
+.frise-item h4{font-size:clamp(24px,3.45vw,63px);}
+.frise-item p{font-size:clamp(18px,2.42vw,60px);}
+.bloc-carte h4{font-size:clamp(22px,3.10vw,60px);}
+.bloc-carte ul{font-size:clamp(18px,2.42vw,60px);}
+.bloc-carte p{font-size:clamp(18px,2.42vw,60px);}
+.puce-espece span{font-size:clamp(18px,2.42vw,60px);}
+.etape h4{font-size:clamp(22px,3.10vw,60px);}
+.etape p{font-size:clamp(18px,2.42vw,60px);}
+.etape .partenaire{font-size:clamp(18px,1.90vw,60px);}
+.pied-partenaires{font-size:clamp(18px,1.90vw,60px);}
+.pin-label{font-size:clamp(18px,1.90vw,60px);}
+.carte-legende{font-size:clamp(18px,1.90vw,60px);}
+.live-label{font-size:clamp(18px,1.95vw,60px);}
+.detail-placeholder .picto-grand{font-size:clamp(48px,7.36vw,144px);}
+.memory-info{font-size:clamp(18px,2.42vw,60px);}
+.memory-carte .dos{font-size:clamp(30px,5.06vw,90px);}
+.btn-jeu{font-size:clamp(18px,2.30vw,60px);}
+.lab-intro{font-size:clamp(18px,2.42vw,60px);}
+.lab-btn{font-size:clamp(27px,4.37vw,75px);}
+.lab-reset{font-size:clamp(18px,2.30vw,60px);}
+.lab-victoire{font-size:clamp(20px,2.53vw,60px);}
+.nav-pages a{font-size:clamp(18px,1.90vw,60px);}
+.holobio-launch strong{font-size:clamp(18px,2.42vw,60px);}
+.holobio-launch-small{font-size:1.90vw;}
+.cc-wrap .section-titre h1{font-size:clamp(30px,5.29vw,108px);}
+.cc-controles button{font-size:clamp(30px,4.37vw,90px);}
+.cc-fiche-nom{font-size:clamp(24px,3.45vw,72px);}
+.cc-fiche-etat{font-size:clamp(18px,2.18vw,60px);}
+.cc-fiche button{font-size:clamp(30px,4.14vw,84px);}
+.cc-legende h2{font-size:clamp(22px,3.22vw,66px);}
+.cc-filtre-txt{font-size:clamp(18px,2.02vw,60px);}
+.cc-filtre-n{font-size:clamp(18px,1.95vw,60px);}
+.cc-actions button{font-size:clamp(18px,1.95vw,60px);}
+.cc-total{font-size:clamp(18px,1.90vw,60px);}
+.cc-source{font-size:clamp(18px,1.90vw,60px);}
+.suivi-num{font-size:clamp(18px,2.18vw,60px);}
+.suivi-pic{font-size:clamp(51px,9.00vw,192px);}
+.suivi-nom{font-size:clamp(27px,4.37vw,90px);}
+.suivi-fleche{font-size:clamp(24px,3.45vw,72px);}
+.suivi-retour{font-size:clamp(18px,2.30vw,60px);}
+.suivi-texte{font-size:clamp(21px,2.99vw,60px);}
+.cc-def{font-size:clamp(18px,2.42vw,60px);}
+.cc-anim-btn{font-size:clamp(27px,3.68vw,78px);}
+.cc-anim-leg{font-size:clamp(18px,1.90vw,60px);}
+.cc-fiche-expl{font-size:clamp(18px,2.18vw,60px);}
+.cc-groupe h3{font-size:clamp(18px,1.90vw,60px);}
+.cc-modal-boite h2{font-size:clamp(30px,5.06vw,102px);}
+.cc-modal-fermer{font-size:clamp(33px,4.60vw,96px);}
+.cc-modal-grille h3{font-size:clamp(22px,3.22vw,66px);}
+.cc-modal-grille p{font-size:clamp(18px,2.53vw,60px);}
+.seine-wrap .section-titre h1{font-size:clamp(30px,5.29vw,108px);}
+.cmp-vide span{font-size:clamp(30px,5.52vw,114px);}
+.cmp-vide small{font-size:clamp(18px,2.07vw,60px);}
+.cmp-etiquette{font-size:clamp(18px,2.07vw,60px);}
+.cmp-poignee i{font-size:clamp(27px,4.14vw,84px);}
+.cmp-lieux button{font-size:clamp(18px,2.07vw,60px);}
+.cmp-zoom button{font-size:clamp(30px,4.14vw,84px);}
+.cmp-credit{font-size:clamp(18px,1.90vw,60px);}
+.histoire h2{font-size:clamp(24px,3.68vw,72px);}
+.frise-h-item .periode{font-size:clamp(18px,1.95vw,60px);}
+.frise-h-item h4{font-size:clamp(20px,2.76vw,60px);}
+.frise-h-item p{font-size:clamp(18px,2.34vw,60px);}
+#jeu-memory .memory-carte .dos{font-size:clamp(42px,7.82vw,156px);}
+#jeu-memory .memory-carte .face b{font-size:clamp(18px,2.30vw,60px);}
+#jeu-memory .memory-info{font-size:clamp(20px,2.76vw,60px);}
+.lab-texte .lab-intro{font-size:clamp(18px,2.53vw,60px);}
+.lab-legende{font-size:clamp(18px,2.18vw,60px);}
+.lab-controles .lab-btn{font-size:clamp(33px,5.06vw,96px);}
+.ang-message b{font-size:clamp(27px,4.60vw,96px);}
+.ang-message span{font-size:clamp(18px,2.30vw,60px);}
+.ang-score{font-size:clamp(18px,2.53vw,60px);}
+.cmp-choix-titre{font-size:clamp(18px,1.95vw,60px);}
+.cmp-choix button{font-size:clamp(18px,2.07vw,60px);}
+.cm-vide{font-size:clamp(18px,2.30vw,60px);}
+.cm-label{font-size:clamp(18px,1.95vw,60px);}
+.cm-controles button{font-size:clamp(30px,4.14vw,84px);}
+.cm-controles .cm-fond{font-size:clamp(18px,2.07vw,60px);}
+.cm-credit{font-size:clamp(18px,1.90vw,60px);}
+.lecteur-titre{font-size:clamp(18px,2.30vw,60px);}
+.lecteur-fermer{font-size:clamp(20px,2.99vw,60px);}
+.lecteur-chargement{font-size:clamp(18px,2.76vw,60px);}
+/* ---------- mise en page portrait : en-tête, barre basse ---------- */
+:root{--nav-h:10vh;}
+.entete{flex-direction:column; align-items:stretch; gap:1.2vh; padding:2.2vh 4vw .8vh;}
+.marque{flex-direction:row; align-items:baseline; gap:2vw; flex-wrap:wrap;}
+.nav-pages{width:100%; justify-content:space-between; gap:.4vw; flex-wrap:wrap;}
+.nav-pages a{padding:.6em .7em; font-size:1.95vw;}
+.rn-label{font-size:1.9vw; letter-spacing:.08em;}
+.rn-fish .nom-mini{font-size:1.7vw;}
+
+/* ---------- poissons migrateurs : liste ---------- */
+.holobio-launch{top:11.5vh; right:4vw; width:17vw; height:17vw;}
+.holobio-launch strong{font-size:2.2vw;}
+.holobio-launch-small{font-size:1.5vw;}
+.vue-liste .section-titre{padding-right:19vw;}
+.grille-poissons{grid-template-columns:repeat(2,1fr); gap:1.8vh 2.4vw; height:auto;}
+.carte-poisson .visuel{display:none;}
+.carte-poisson .photo-espece{height:17vh;}
+.carte-poisson h3{font-size:3vw;}
+
+/* ---------- fiche d'un poisson : carrousel pleine largeur, texte à gauche, vidéo agrandie à droite ---------- */
+.fiche-corps{display:grid; grid-template-columns:1.12fr 1fr; grid-template-rows:auto minmax(0,1fr); gap:2vh 3vw; height:calc(100% - 7vh); align-items:start;}
+.fiche-droite{display:contents;}
+.fiche-droite .fiche-carousel{grid-column:1 / -1; grid-row:1; align-self:start;}
+.fiche-droite .carousel-main{aspect-ratio:16/9; max-height:none;}
+.fiche-droite .carousel-thumb{flex-basis:11vw; height:7.6vw;}
+.fiche-gauche{grid-column:1; grid-row:2; max-height:100%; overflow-y:auto; scrollbar-width:none; min-height:0;}
+.fiche-gauche::-webkit-scrollbar{display:none;}
+.fiche-droite .fiche-video{grid-column:2; grid-row:2; width:100%; height:auto; aspect-ratio:2/3; align-self:start; justify-self:stretch; max-height:100%;}
+
+/* ---------- ajustements 2 ---------- */
+.nav-pages{flex-wrap:nowrap;}
+.nav-pages a{font-size:1.72vw; padding:.55em .5em; letter-spacing:0;}
+.grille-poissons{height:calc(100vh - var(--nav-h) - 24vh); grid-template-rows:repeat(3,minmax(0,1fr));}
+.carte-poisson{display:flex; flex-direction:column; min-height:0; padding:1.2vh 1.6vw;}
+.carte-poisson .photo-espece{height:auto; flex:1 1 0; min-height:0;}
+.fiche-corps{grid-template-columns:1.3fr 1fr; gap:1.6vh 3vw;}
+.fiche-droite .carousel-main{aspect-ratio:2/1;}
+.fiche-droite .carousel-thumb{flex-basis:10vw; height:6.2vw;}
+.fiche-gauche{overflow-y:auto; scrollbar-width:thin; scrollbar-color:var(--or-frai) transparent;}
+.fiche-gauche::-webkit-scrollbar{display:block; width:6px;}
+.fiche-gauche::-webkit-scrollbar-thumb{background:var(--or-frai); border-radius:3px;}
+.fiche-texte p.long{font-size:2.05vw; line-height:1.45;}
+.fiche-anecdote{font-size:1.95vw; line-height:1.4;}
+.fiche-entete h2{font-size:4.2vw;}
+.fiche-entete .latin{font-size:2vw;}
+.fiche-badge{font-size:1.65vw; padding:.4em .8em;}
+.stat .label{font-size:1.55vw;} .stat .valeur{font-size:2.05vw;}
+.fiche-droite .fiche-video{aspect-ratio:2/3;}
+
+.fiche-corps{grid-template-columns:1.05fr 1fr;}
+
+/* ---------- restauration : carte large, légende compacte en dessous ---------- */
+.cc-wrap{height:calc(100% - 11vh);}
+.cc-def{font-size:2.1vw; max-width:none;}
+.cc-wrap .section-titre h1{font-size:5vw;}
+.cc-layout{grid-template-columns:minmax(0,1fr); grid-template-rows:minmax(0,1fr) auto; gap:1.2vh;}
+.cc-legende{padding:1vh 2vw;}
+.cc-filtres{display:grid !important; grid-template-columns:1fr 1fr; gap:.6vh 2.4vw !important; justify-content:stretch !important; align-items:start;}
+.cc-filtre{padding:.3vh .8vw !important;}
+.cc-filtre-txt{font-size:1.85vw !important; line-height:1.15;}
+.cc-filtre-n{font-size:1.7vw;}
+.cc-filtre img{width:4.2vw !important; height:4.2vw !important;}
+.cc-groupe h3{font-size:1.7vw;}
+.cc-actions button{font-size:1.8vw; padding:.7vh .4vw;}
+.cc-total{font-size:1.7vw; margin-top:.4vh;} .cc-source{font-size:1.5vw; margin-top:.2vh;}
+.cc-controles button{width:6.6vw; height:6.6vw; font-size:3.6vw;}
+.cc-anim-btn{font-size:3.4vw !important;}
+.cc-fiche{max-width:70%;}
+.cc-fiche-nom{font-size:3vw;} .cc-fiche-etat{font-size:2vw;} .cc-fiche-expl{font-size:2vw;}
+
+/* ---------- carte des stations : textes lisibles ---------- */
+#cs-svg text[font-size="26"]{font-size:35px;}
+#cs-svg text[font-size="32"]{font-size:44px;}
+#cs-svg text[font-size="40"]{font-size:56px;}
+#cs-svg text[font-size="22"]{font-size:30px;}
+.cm-label{font-size:1.95vw;}
+.cm-point{width:4.4vw; height:4.4vw;}
+
+/* ---------- espace jeunes : onglets sur une ligne, plateaux bas et grands ---------- */
+.onglets{flex-wrap:nowrap; gap:1.2vw;}
+.onglet{padding:.85em 1em; font-size:1.8vw; white-space:nowrap;}
+#jeunes .panneau-onglet.actif{position:absolute; left:4vw; right:4vw; top:27vh; bottom:calc(var(--nav-h) + 1vh); min-height:0; height:auto;}
+#jeu-memory.actif{justify-content:flex-end; padding-bottom:0;}
+#jeu-memory .memory-grille{grid-template-columns:repeat(3,1fr); width:92vw; gap:1.6vw;}
+#jeu-memory .memory-carte{aspect-ratio:4/3;}
+#jeu-memory .memory-info{font-size:2.3vw; margin-bottom:1vh;}
+.memory-nage{top:26vh; height:60vh;}
+#jeu-labyrinthe.actif{gap:1.2vh;}
+.lab-zone{flex-direction:column; gap:1vh;}
+.lab-texte{max-width:92vw;}
+.lab-texte .lab-intro{font-size:2.1vw; margin-bottom:.8vh;}
+.lab-legende{flex-direction:row; gap:3vw; font-size:1.9vw;}
+#jeu-labyrinthe .lab-grille{width:min(88vw,44vh);}
+.lab-controles{gap:2vw;}
+.lab-controles .lab-btn{width:12vw; height:12vw; font-size:5vw;}
+.lab-controles .lab-reset{font-size:2vw; padding:1.4vh 2.4vw; margin-left:1vw;}
+#jeu-anguille.actif{gap:1.2vh;}
+.ang-cadre{width:min(92vw,50vh);}
+.ang-score{font-size:2.1vw;}
+
+.cm-label{font-size:1.85vw; padding:.25em .7em;}
+.cc-lbl{font-size:27px; stroke-width:7px;}
+.cc-fleuve{font-size:36px;}
+.cc-balise-txt{font-size:22px;}
+
+.onglet{font-size:1.62vw; padding:.8em .75em;}
+.onglets{gap:.9vw;}
+#jeu-memory .memory-grille{width:100%;}
+.lab-texte .lab-intro{font-size:2.3vw;}
+.lab-legende{font-size:2vw;}
+.ang-cadre{width:92vw;}
+.lab-texte .lab-intro, #jeu-anguille .lab-intro{font-size:2.3vw;}
+.frise-h-item p{font-size:2.1vw; line-height:1.45;}
+.frise-h-item h4{font-size:2.6vw;}
+.frise-h-item .periode{font-size:1.8vw;}
+
+/* carte des stations : cadre moins haut pour remonter la fiche de la station */
+.cs-cadre{height:32vh;}
+.carte-layout{gap:1.6vh;}
+
+/* ---------- suivis scientifiques : carrousel pleine largeur en haut, texte dessous ---------- */
+.suivi-page{height:calc(100% - 11vh);}
+.suivi-fiche{display:flex; flex-direction:column; gap:1.6vh;}
+.suivi-fiche .sg{order:-1; flex:none; height:40vh;}
+.suivi-fiche .suivi-texte-riche{flex:1; min-height:0; padding-right:0;}
+.sg-vignettes{gap:1.2vw;}
+.sg-fleche{width:8vw; height:8vw; font-size:5vw;}
+.sg-compteur{font-size:1.8vw;}
+.sp-eyebrow{font-size:1.9vw;}
+.suivi-texte-riche h1{font-size:4.1vw;}
+.suivi-texte-riche h3{font-size:3vw;}
+.suivi-texte-riche p, .sp-points{font-size:2.3vw;}
+.suivi-texte-riche p.sp-lead{font-size:2.5vw;}
+.btn-expert{font-size:2.4vw; padding:1.2vh 3.6vw;}
+.lecteur-fermer{font-size:2.6vw; padding:1.4vh 4vw;}
+.lecteur-titre{font-size:2vw;}
+
+.suivi-fiche .sg{height:36vh;}
+}

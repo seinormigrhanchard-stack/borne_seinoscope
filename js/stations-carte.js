@@ -12,14 +12,14 @@
 
   /* Stations : latitude, longitude, cours d'eau où recaler le point, côté du libellé, décalage éventuel (px du dessin) */
   const POS = {
-    'pont-audemer':  {lat:49.352806, lon:0.524107, riv:'r-risle', cote:'d'},
-    'poses-rg':      {lat:49.308458, lon:1.235280, riv:'r-seine', cote:'b', dx:-6, dy:12},
-    'poses-rd':      {lat:49.311108, lon:1.237675, riv:'r-seine', cote:'d', dx:16, dy:-14, comme:'poses-rg'},   // Amfreville-sous-les-Monts : même point que Poses RG, décalé
+    'pont-audemer':  {lat:49.352806, lon:0.524107, riv:'r-risle', cote:'d', dy:-30},
+    'poses-rg':      {lat:49.308458, lon:1.235280, riv:'r-seine', cote:'b', dx:-8, dy:16},
+    'poses-rd':      {lat:49.311108, lon:1.237675, riv:'r-seine', cote:'d', dx:20, dy:-30, comme:'poses-rg'},   // Amfreville-sous-les-Monts : même point que Poses RG, décalé
     'pontoise':      {lat:49.040639, lon:2.097888, riv:'r-oise',  cote:'g'},
     'choisy-au-bac': {lat:49.431518, lon:2.887515, riv:'r-aisne', cote:'g'},
-    'maisons-alfort':{lat:48.815917, lon:2.424672, riv:'r-marne', cote:'d'}
+    'maisons-alfort':{lat:48.815917, lon:2.424672, riv:'r-marne', cote:'b'}
   };
-  const COURT = {'poses-rg':'Poses RG', 'poses-rd':'Amfreville (Poses RD)', 'pontoise':'Pontoise', 'choisy-au-bac':'Choisy-au-Bac', 'maisons-alfort':'Maisons-Alfort', 'pont-audemer':'Pont-Audemer'};
+  const COURT = {'poses-rg':'Poses RG', 'poses-rd':'Amfreville (RD)', 'pontoise':'Pontoise', 'choisy-au-bac':'Choisy-au-Bac', 'maisons-alfort':'Maisons-Alfort', 'pont-audemer':'Pont-Audemer'};
 
   // recale le point sur le cours d'eau le plus proche (s'il est à moins de 30 unités du dessin)
   function recaler(p, idRiv){
@@ -35,9 +35,9 @@
     const base = c.comme ? POS[c.comme] : c;
     let p = recaler(proj(base.lat, base.lon), base.riv); p = {x:p.x + (c.dx || 0), y:p.y + (c.dy || 0)};
     const b = document.createElement('button');
-    b.type = 'button'; b.className = 'cm-pin tap' + (s.statut ? ' projet' : '') + (c.cote === 'g' ? ' gauche' : '') + (c.cote === 'b' ? ' bas' : '');
+    b.type = 'button'; b.className = 'cm-pin tap' + '' + (c.cote === 'g' ? ' gauche' : '') + (c.cote === 'b' ? ' bas' : '');
     b.dataset.id = s.id;
-    b.innerHTML = '<span class="cm-point"></span><span class="cm-label">' + COURT[s.id] + ' · ' + s.riviere + '</span>';
+    b.innerHTML = '<span class="cm-point"></span><span class="cm-label">' + COURT[s.id] + '</span>';
     b.addEventListener('click', () => afficherStation(s.id));
     pinsEl.appendChild(b);
     return {el:b, p};

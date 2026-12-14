@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#071C24">
   <title>SEINOSCOPE — Le comptage des anguilles</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/portrait.css" media="(orientation: portrait)">
 </head>
 <body>
 <div id="app">
@@ -13,17 +14,28 @@
 <div class="entete">
 <div class="marque"><span class="nom">SEINOSCOPE</span><span class="lieu">Poses · Eure · Passe à poissons</span></div>
 
-<nav aria-label="Navigation principale" class="nav-pages"><a href="index.html">Accueil</a><a href="poissons.html">Poissons</a><a href="seine.html">La Seine</a><a aria-current="page" href="suivi.html">Suivi</a><a href="restauration.html">Restauration</a><a href="carte.html">Carte</a><a href="jeunes.html">Espace jeunes</a></nav></div>
-<div class="cc-wrap">
-<a class="suivi-retour" href="suivi.html">← Le suivi scientifique</a>
-<div class="section-titre">
-<h1><span class="suivi-pic-t">🪤</span> Le comptage des anguilles</h1>
-</div>
-<div class="suivi-detail">
-<div class="suivi-texte"><p class="a-venir">Texte à venir.</p></div>
-<div class="suivi-photos">
-<div class="suivi-photo a-venir">Photo à venir</div>
-<div class="suivi-photo a-venir">Photo à venir</div>
+<nav aria-label="Navigation principale" class="nav-pages"><a href="index.html">Accueil</a><a href="poissons.html">Poissons</a><a href="seine.html">La Seine</a><a aria-current="page" href="suivi.html">Suivis</a><a href="restauration.html">Restauration</a><a href="carte.html">Carte</a><a href="jeunes.html">Espace jeunes</a></nav></div>
+<div class="suivi-page">
+<a class="suivi-retour" href="suivi.html">← Les suivis scientifiques</a>
+<div class="suivi-fiche">
+<article class="suivi-texte-riche">
+<p class="sp-eyebrow">🪤 Le comptage des anguilles</p>
+<h1>Le barrage de Poses : porte d&#x27;entrée des jeunes anguilles dans la Seine</h1>
+<button type="button" class="btn-expert tap" data-video="videos/paroles-d-experts/comptage-anguilles.mp4" data-titre="Le comptage des anguilles">🎙️ Parole d’expert</button>
+<p class="sp-lead">Premier obstacle sur la Seine à environ 160 km de la mer, le barrage de Poses-Amfreville est un point de passage stratégique pour les anguillettes (jeunes anguilles d&#x27;environ 10 à 15 cm) qui remontent le fleuve pour grandir en eau douce.</p>
+<p>Depuis <strong>2014</strong> en rive gauche et <strong>2018</strong> en rive droite, l&#x27;association <strong>Seinormigr</strong> suit cette migration du printemps à l&#x27;automne grâce à des passes à anguilles équipées de deux outils complémentaires :</p>
+<ul class="sp-points">
+<li><strong>Le piégeage et la biométrie :</strong> En rampant sur le tapis-brosse humide de la passe, une partie des anguillettes arrive dans un bac de capture. Les techniciens les relèvent et les dénombrent. Un échantillon d&#x27;individus est ensuite endormi quelques instants pour être <strong>mesuré et pesé</strong> (afin de connaître leur âge et leur état de santé), avant que toutes les anguilles ne soient <strong>relâchées vivantes</strong> en amont du barrage.</li>
+<li><strong>Le système SICAAV (comptage automatique par vision) :</strong> Installé sur la rampe de montaison, ce dispositif innovant filme et analyse en continu le passage des anguillettes grâce à une caméra. Il permet de compter et mesurer automatiquement des milliers d&#x27;individus <strong>24h/24 et sans aucune manipulation</strong>, même lors des gros pics nocturnes de migration.</li>
+</ul>
+<h3>Des chiffres qui racontent la remontée</h3>
+<p>Alors que l&#x27;on comptait environ <strong>380 000 anguillettes</strong> par an à la fin des années 2010, les passages ont fortement augmenté ces dernières années pour franchir un cap historique : en <strong>2026</strong>, un <strong>record de 2 millions d&#x27;individus</strong> a été comptabilisé au barrage. Un signe encourageant, même si l&#x27;anguille européenne reste en danger critique d&#x27;extinction</p>
+</article>
+<div class="sg" data-photos='["img/suivi/anguilles/1.jpg", "img/suivi/anguilles/2.jpg", "img/suivi/anguilles/3.jpg", "img/suivi/anguilles/4.jpg", "img/suivi/anguilles/5.jpg"]' data-alt="Photo du suivi : Le comptage des anguilles">
+<div class="sg-main"><div class="sg-fond"></div><img class="sg-img" alt="" draggable="false">
+<button type="button" class="sg-fleche prev" aria-label="Photo précédente">‹</button><button type="button" class="sg-fleche next" aria-label="Photo suivante">›</button>
+<span class="sg-compteur"></span></div>
+<div class="sg-vignettes"><button type="button" class="sg-vignette tap" data-i="0" aria-label="Photo 1"><img src="img/suivi/anguilles/t1.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="1" aria-label="Photo 2"><img src="img/suivi/anguilles/t2.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="2" aria-label="Photo 3"><img src="img/suivi/anguilles/t3.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="3" aria-label="Photo 4"><img src="img/suivi/anguilles/t4.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="4" aria-label="Photo 5"><img src="img/suivi/anguilles/t5.jpg" alt="" draggable="false"></button></div>
 </div>
 </div>
 </div>
@@ -39,5 +51,6 @@
 </div>
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
+<script src="js/suivi-page.js"></script>
 </body>
 </html>

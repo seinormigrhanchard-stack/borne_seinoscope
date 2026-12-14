@@ -1,7 +1,7 @@
 // Dispositifs de franchissement piscicole — état d'avancement (carte VNF, DT Bassin de la Seine)
 // [catégorie, site, x, y] — x/y en pixels sur l'image img/carte-continuite.jpg (2400 × 1500)
 const CC_MARQUEURS = [["chambre","Poses",664,676],
-  ["barrage","Poses",738,649],
+  ["barrage","Poses",835,607],
   ["micro_eq","Poses",770,646],
   ["barrage","Notre-Dame-de-la-Garenne",859,712],
   ["micro_eq","Notre-Dame-de-la-Garenne",891,697],

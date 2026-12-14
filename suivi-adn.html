@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#071C24">
   <title>SEINOSCOPE — L’ADN environnemental</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/portrait.css" media="(orientation: portrait)">
 </head>
 <body>
 <div id="app">
@@ -13,17 +14,29 @@
 <div class="entete">
 <div class="marque"><span class="nom">SEINOSCOPE</span><span class="lieu">Poses · Eure · Passe à poissons</span></div>
 
-<nav aria-label="Navigation principale" class="nav-pages"><a href="index.html">Accueil</a><a href="poissons.html">Poissons</a><a href="seine.html">La Seine</a><a aria-current="page" href="suivi.html">Suivi</a><a href="restauration.html">Restauration</a><a href="carte.html">Carte</a><a href="jeunes.html">Espace jeunes</a></nav></div>
-<div class="cc-wrap">
-<a class="suivi-retour" href="suivi.html">← Le suivi scientifique</a>
-<div class="section-titre">
-<h1><span class="suivi-pic-t">🧬</span> L’ADN environnemental</h1>
-</div>
-<div class="suivi-detail">
-<div class="suivi-texte"><p class="a-venir">Texte à venir.</p></div>
-<div class="suivi-photos">
-<div class="suivi-photo a-venir">Photo à venir</div>
-<div class="suivi-photo a-venir">Photo à venir</div>
+<nav aria-label="Navigation principale" class="nav-pages"><a href="index.html">Accueil</a><a href="poissons.html">Poissons</a><a href="seine.html">La Seine</a><a aria-current="page" href="suivi.html">Suivis</a><a href="restauration.html">Restauration</a><a href="carte.html">Carte</a><a href="jeunes.html">Espace jeunes</a></nav></div>
+<div class="suivi-page">
+<a class="suivi-retour" href="suivi.html">← Les suivis scientifiques</a>
+<div class="suivi-fiche">
+<article class="suivi-texte-riche">
+<p class="sp-eyebrow">🧬 L’ADN environnemental</p>
+<h1>L&#x27;ADN environnemental (ADNe) : détecter les poissons dans une simple goutte d&#x27;eau</h1>
+
+<p class="sp-lead">Comment repérer des poissons migrateurs rares et discrets, comme la <strong>Grande alose</strong>, dans d&#x27;immenses cours d&#x27;eau sans jamais les capturer ni même les voir ? L&#x27;association SEINORMIGR et ses partenaires scientifiques utilisent une méthode digne de la police scientifique : l&#x27;<strong>ADN environnemental</strong>.</p>
+<h3>Comment ça marche ?</h3>
+<p>En nageant, chaque poisson laisse derrière lui des traces invisibles dans l&#x27;eau : mucus, écailles, cellules ou déjections.</p>
+<ul class="sp-points">
+<li><strong>Le prélèvement sur le terrain :</strong> À l&#x27;aide d&#x27;une pompe et d&#x27;une capsule filtrante, les techniciens filtrent plusieurs litres d&#x27;eau de rivière directement depuis la berge ou en bateau, sans aucun impact sur le milieu.</li>
+<li><strong>L&#x27;analyse en laboratoire :</strong> Les fragments d&#x27;ADN piégés dans le filtre sont extraits puis comparés à une banque génétique de référence (comme un « code-barres ») pour identifier précisément quelles espèces sont passées par là.</li>
+</ul>
+<h3>De nouvelles découvertes sur le bassin de la Seine</h3>
+<p>Déployée sur l&#x27;axe Seine et ses affluents (notamment lors des campagnes de <strong>2024 et 2025</strong>) en complément de la cartographie des habitats, cette technique permet d&#x27;explorer de nouveaux territoires. Elle a par exemple permis de détecter la présence de la Grande alose sur l&#x27;<strong>Eure</strong> ou encore sur la <strong>Vieille Oise</strong>, révélant de nouvelles zones potentielles de reproduction pour mieux protéger ces espèces.</p>
+</article>
+<div class="sg" data-photos='["img/suivi/adn/1.jpg", "img/suivi/adn/2.jpg", "img/suivi/adn/3.jpg", "img/suivi/adn/4.jpg", "img/suivi/adn/5.jpg"]' data-alt="Photo du suivi : L’ADN environnemental">
+<div class="sg-main"><div class="sg-fond"></div><img class="sg-img" alt="" draggable="false">
+<button type="button" class="sg-fleche prev" aria-label="Photo précédente">‹</button><button type="button" class="sg-fleche next" aria-label="Photo suivante">›</button>
+<span class="sg-compteur"></span></div>
+<div class="sg-vignettes"><button type="button" class="sg-vignette tap" data-i="0" aria-label="Photo 1"><img src="img/suivi/adn/t1.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="1" aria-label="Photo 2"><img src="img/suivi/adn/t2.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="2" aria-label="Photo 3"><img src="img/suivi/adn/t3.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="3" aria-label="Photo 4"><img src="img/suivi/adn/t4.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="4" aria-label="Photo 5"><img src="img/suivi/adn/t5.jpg" alt="" draggable="false"></button></div>
 </div>
 </div>
 </div>
@@ -39,5 +52,6 @@
 </div>
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
+<script src="js/suivi-page.js"></script>
 </body>
 </html>

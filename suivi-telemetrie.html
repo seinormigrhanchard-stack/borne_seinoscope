@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#071C24">
   <title>SEINOSCOPE — La télémétrie</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/portrait.css" media="(orientation: portrait)">
 </head>
 <body>
 <div id="app">
@@ -13,17 +14,29 @@
 <div class="entete">
 <div class="marque"><span class="nom">SEINOSCOPE</span><span class="lieu">Poses · Eure · Passe à poissons</span></div>
 
-<nav aria-label="Navigation principale" class="nav-pages"><a href="index.html">Accueil</a><a href="poissons.html">Poissons</a><a href="seine.html">La Seine</a><a aria-current="page" href="suivi.html">Suivi</a><a href="restauration.html">Restauration</a><a href="carte.html">Carte</a><a href="jeunes.html">Espace jeunes</a></nav></div>
-<div class="cc-wrap">
-<a class="suivi-retour" href="suivi.html">← Le suivi scientifique</a>
-<div class="section-titre">
-<h1><span class="suivi-pic-t">📍</span> La télémétrie</h1>
-</div>
-<div class="suivi-detail">
-<div class="suivi-texte"><p class="a-venir">Texte à venir.</p></div>
-<div class="suivi-photos">
-<div class="suivi-photo a-venir">Photo à venir</div>
-<div class="suivi-photo a-venir">Photo à venir</div>
+<nav aria-label="Navigation principale" class="nav-pages"><a href="index.html">Accueil</a><a href="poissons.html">Poissons</a><a href="seine.html">La Seine</a><a aria-current="page" href="suivi.html">Suivis</a><a href="restauration.html">Restauration</a><a href="carte.html">Carte</a><a href="jeunes.html">Espace jeunes</a></nav></div>
+<div class="suivi-page">
+<a class="suivi-retour" href="suivi.html">← Les suivis scientifiques</a>
+<div class="suivi-fiche">
+<article class="suivi-texte-riche">
+<p class="sp-eyebrow">📍 La télémétrie</p>
+<h1>La télémétrie acoustique : suivre les poissons à la trace dans la Seine (Projet CONSACRE)</h1>
+
+<p class="sp-lead">Une fois qu&#x27;ils ont franchi le barrage de Poses, comment les poissons migrateurs se déplacent-ils dans la Seine jusqu&#x27;aux portes de Paris ? Pour le découvrir, l&#x27;association <strong>Seinormigr</strong> a participé au programme scientifique <strong>CONSACRE</strong>, coordonné par l&#x27;<strong>INRAE</strong> et le <strong>GIP Seine-Aval</strong>.</p>
+<h3>Des « puces » sonores pour suivre leur voyage</h3>
+<p>Entre 2020 et 2021, les scientifiques et les techniciens ont équipé <strong>148 poissons</strong> (grandes aloses, lamproies marines, anguilles, barbeaux…) d&#x27;un minuscule <strong>émetteur acoustique</strong> avant de les relâcher.</p>
+<ul class="sp-points">
+<li><strong>Un réseau d&#x27;écoute sous l&#x27;eau :</strong> Tout au long des <strong>185 km</strong> de fleuve séparant Poses de Suresnes (ponctués de 7 grands barrages), des micros sous-marins appelés <strong>hydrophones</strong> ont été installés.</li>
+<li><strong>Une carte d&#x27;identité sonore :</strong> À chaque fois qu&#x27;un poisson équipé passe à proximité d&#x27;un hydrophone, l&#x27;appareil enregistre son signal unique, permettant de reconstituer son parcours jour après jour.</li>
+</ul>
+<h3>Ce que cette étude a révélé</h3>
+<p>Ce suivi haute technologie a permis de comprendre le comportement des poissons face aux obstacles. Les chercheurs ont par exemple découvert que les <strong>grandes aloses empruntent fréquemment les écluses des bateaux</strong> pour franchir les barrages, en complément des passes à poissons. Ces résultats précieux aident aujourd&#x27;hui à améliorer les aménagements pour faciliter la libre circulation des migrateurs sur l&#x27;axe Seine.</p>
+</article>
+<div class="sg" data-photos='["img/suivi/telemetrie/1.jpg", "img/suivi/telemetrie/2.jpg", "img/suivi/telemetrie/3.jpg", "img/suivi/telemetrie/4.jpg", "img/suivi/telemetrie/5.jpg"]' data-alt="Photo du suivi : La télémétrie">
+<div class="sg-main"><div class="sg-fond"></div><img class="sg-img" alt="" draggable="false">
+<button type="button" class="sg-fleche prev" aria-label="Photo précédente">‹</button><button type="button" class="sg-fleche next" aria-label="Photo suivante">›</button>
+<span class="sg-compteur"></span></div>
+<div class="sg-vignettes"><button type="button" class="sg-vignette tap" data-i="0" aria-label="Photo 1"><img src="img/suivi/telemetrie/t1.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="1" aria-label="Photo 2"><img src="img/suivi/telemetrie/t2.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="2" aria-label="Photo 3"><img src="img/suivi/telemetrie/t3.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="3" aria-label="Photo 4"><img src="img/suivi/telemetrie/t4.jpg" alt="" draggable="false"></button><button type="button" class="sg-vignette tap" data-i="4" aria-label="Photo 5"><img src="img/suivi/telemetrie/t5.jpg" alt="" draggable="false"></button></div>
 </div>
 </div>
 </div>
@@ -39,5 +52,6 @@
 </div>
 <script src="js/data.js"></script>
 <script src="js/app.js"></script>
+<script src="js/suivi-page.js"></script>
 </body>
 </html>

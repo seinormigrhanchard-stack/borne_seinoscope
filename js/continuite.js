@@ -74,6 +74,16 @@
   const calqueFront = el('g', {}, calqueAnim);
   const calqueFish = el('g', {}, calqueAnim);
 
+  /* traits reliant chaque chambre de visualisation à la passe à poissons où elle est installée (indices dans CC_MARQUEURS) */
+  const LIENS = [[0, 2], [7, 11], [18, 22], [28, 34]];
+  const calqueLiens = el('g', {class:'cc-liens'}, svg);
+  const liens = LIENS.map(([a, b]) => {
+    const A = CC_MARQUEURS[a], B = CC_MARQUEURS[b], g = el('g', {class:'cc-lien'}, calqueLiens);
+    el('line', {x1:A[2], y1:A[3], x2:B[2], y2:B[3], class:'cc-lien-halo'}, g);
+    el('line', {x1:A[2], y1:A[3], x2:B[2], y2:B[3], class:'cc-lien-trait'}, g);
+    return {g, a, b};
+  });
+
   /* ================= pastilles ================= */
   const calqueMk = el('g', {}, svg);
   let deplace = false, selection = null;
@@ -109,6 +119,7 @@
   });
   function appliquer(){
     marqueurs.forEach(m => m.el.classList.toggle('cache', masquees.has(m.cat)));
+    liens.forEach(l => l.g.classList.toggle('cache', masquees.has(marqueurs[l.a].cat) || masquees.has(marqueurs[l.b].cat)));
     legende.querySelectorAll('.cc-filtre').forEach(b => {
       const on = !masquees.has(b.dataset.cat);
       b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.classList.toggle('off', !on);
@@ -192,8 +203,7 @@
   trajets.forEach(tr => {
     for(let i = 0; i < tr.n; i++) tr.fish.push(creerPoisson(i * 2.4));
     // balises : ouvrages à règle (ou « Passage libre » en bout de trajet)
-    const balises = tr.regles.length ? tr.regles.map(r => ({type:r.type, x:marqueurs[r.i].x, y:marqueurs[r.i].y}))
-                                     : [(q => ({type:'libre', x:q.x, y:q.y}))(tr.p.getPointAtLength(tr.L))];
+    const balises = tr.regles.map(r => ({type:r.type, x:marqueurs[r.i].x, y:marqueurs[r.i].y}));
     balises.forEach(bl => {
       const g = el('g', {class:'cc-balise ' + (bl.type === 'bloc' ? 'front' : bl.type), transform:'translate('+bl.x+' '+bl.y+')'}, calqueFront);
       el('circle', {class:'cc-onde', r:22, fill:'none'}, g);
@@ -222,7 +232,7 @@
   }
   // chaque poisson : nage → (freiné) → bute → pause → disparaît → repart
   function nouveauDepart(tr, f){
-    f.s = 0; f.ancienS = 0; f.op = 0; f.etat = 'nage'; f.t = 0;
+    f.s = 0; f.ancienS = 0; f.op = 0; f.entree = 0; f.etat = 'nage'; f.t = 0;
     f.passer = !!tr.frein && tr.bloc && Math.random() < 0.4;                    // quelques poissons seulement franchissent le frein
     const arret = f.passer ? tr.bloc : (tr.frein || tr.bloc);
     f.cible = arret ? Math.max(40, arret.s - 24) : tr.L;
@@ -244,9 +254,15 @@
             const d = f.s - tr.frein.s;
             if(d > -70 && d < 60){ v = VITESSE * 0.3; deport = Math.sin(horloge * 14) * 3.4; }
           }
-          f.s += v * dt; f.op = Math.min(1, f.op + dt * 2);
+          f.s += v * dt; f.entree = Math.min(1, f.entree + dt * 2);
           deport += Math.sin(horloge * 5 + f.cible) * 2.4;
-          if(f.s >= f.cible){ f.s = f.cible; f.etat = 'bute'; f.t = 0; }
+          if(f.typeArret === 'libre'){                                         // aucun obstacle : le poisson continue et s'estompe peu à peu
+            f.op = Math.min(f.entree, Math.max(0, (tr.L - f.s) / 190));
+            if(f.s >= tr.L){ f.etat = 'repos'; f.t = 0; f.op = 0; }
+          } else {
+            f.op = f.entree;
+            if(f.s >= f.cible){ f.s = f.cible; f.etat = 'bute'; f.t = 0; }
+          }
         } else if(f.etat === 'bute'){
           const dureeBute = 1.9;
           f.s = f.cible - Math.abs(Math.sin(f.t * 5.2)) * 22 * (1 - f.t / dureeBute * .35); deport = Math.sin(f.t * 21) * 2.4;

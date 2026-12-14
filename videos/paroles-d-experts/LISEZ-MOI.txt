@@ -1,0 +1,16 @@
+PAROLES D'EXPERTS — vidéos à déposer dans ce dossier
+=====================================================
+
+Le bouton « 🎙️ Parole d'expert » des pages de suivi ouvre automatiquement la vidéo portant le nom ci-dessous.
+Il suffit de glisser le fichier dans ce dossier, SANS RIEN MODIFIER AU CODE.
+
+  videocomptage.mp4        ->  page « Le vidéo-comptage »
+  comptage-anguilles.mp4   ->  page « Le comptage des anguilles »
+  monitoring-amont.mp4     ->  page « Le monitoring amont »
+
+Conseils :
+- Format MP4 (vidéo H.264, son AAC), c'est le plus compatible avec le navigateur de la borne.
+- Respecter exactement les noms (minuscules, tirets, extension .mp4).
+- Tant qu'un fichier est absent, un message « Cette vidéo sera bientôt disponible. » s'affiche à la place.
+- Pour changer un nom de fichier : modifier l'attribut data-video du bouton dans la page concernée
+  (suivi-videocomptage.html, suivi-anguilles.html, suivi-monitoring-amont.html).
